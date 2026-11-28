@@ -4,6 +4,14 @@
       <stop offset="0" stop-color="#F2C811"/>
       <stop offset="1" stop-color="#2EC4B6"/>
     </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
   </defs>
-  <rect width="890" height="4" rx="2" fill="url(#d)"/>
+  <rect width="890" height="4" rx="2" fill="url(#d)" opacity="0.85"/>
+  <rect width="120" height="4" rx="2" fill="url(#glint)">
+    <animate attributeName="x" values="-120;890" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
 </svg>
