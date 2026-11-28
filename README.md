@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Mohammad Khairy - Data Analyst and BI Developer"/>
-</p>
-
-<p align="center">
-  <img src="assets/kpi-tiles.svg" width="100%" alt="Key numbers"/>
+  <img src="assets/hero.svg" width="100%" alt="Mohammad Khairy - Data Analyst and BI Developer"/>
 </p>
 
 ## 🗄️ The Analyst, in SQL
