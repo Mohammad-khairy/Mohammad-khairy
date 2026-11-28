@@ -82,16 +82,11 @@ WHERE   certification = 'Google Data Analytics Professional'
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-khairy-rashad-148997356">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://mohammad-khairy.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-F2C811?style=flat-square&logo=githubpages&logoColor=black" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/Mohammad-khairy">
-    <img src="https://img.shields.io/badge/GitHub-12263f?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:xcafh121@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-2ec4b6?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+  <a href="https://www.linkedin.com/in/mohammad-khairy-rashad-148997356"><img src="assets/btn-linkedin.svg" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/btn-portfolio.svg" alt="Portfolio"/></a>
+  &nbsp;
+  <a href="https://github.com/Mohammad-khairy"><img src="assets/btn-github.svg" alt="GitHub"/></a>
+  &nbsp;
+  <a href="mailto:mohammadkhairy321@gmail.com"><img src="assets/btn-gmail.svg" alt="Gmail"/></a>
 </p>
