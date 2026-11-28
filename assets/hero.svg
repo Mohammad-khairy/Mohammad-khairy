@@ -70,11 +70,11 @@
     <!-- live status chip -->
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.7s" fill="freeze"/>
-      <rect x="56" y="374" width="196" height="34" rx="17" fill="#0D1B2E" stroke="#1E3A5F"/>
+      <rect x="56" y="374" width="216" height="34" rx="17" fill="#0D1B2E" stroke="#1E3A5F"/>
       <circle cx="76" cy="391" r="5" fill="#2EC4B6">
         <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
       </circle>
-      <text x="92" y="396" font-size="12" letter-spacing="2" fill="#C9D1D9">BUILDING WITH DATA</text>
+      <text x="92" y="395" font-size="11" letter-spacing="1" fill="#C9D1D9" textLength="150" lengthAdjust="spacingAndGlyphs">BUILDING WITH DATA</text>
     </g>
   </g>
 
@@ -156,20 +156,20 @@
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4s" repeatCount="indefinite"/>
       <rect x="470" y="10" width="172" height="58" rx="12" fill="#0D1B2E" stroke="#F2C811" stroke-opacity="0.5"/>
-      <text x="486" y="34" font-size="10" letter-spacing="2" fill="#5E7186">DASHBOARDS SHIPPED</text>
-      <text x="486" y="56" font-size="22" font-weight="800" fill="#F2C811">7 PROJECTS</text>
+      <text x="486" y="34" font-size="10" letter-spacing="1" fill="#5E7186" textLength="140" lengthAdjust="spacingAndGlyphs">DASHBOARDS SHIPPED</text>
+      <text x="486" y="56" font-size="22" font-weight="800" fill="#F2C811" textLength="130" lengthAdjust="spacingAndGlyphs">7 PROJECTS</text>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.6s" begin="1.2s" repeatCount="indefinite"/>
       <rect x="682" y="362" width="172" height="58" rx="12" fill="#0D1B2E" stroke="#2EC4B6" stroke-opacity="0.5"/>
-      <text x="698" y="386" font-size="10" letter-spacing="2" fill="#5E7186">GOOGLE &#183; ITI HONOR</text>
-      <text x="698" y="408" font-size="22" font-weight="800" fill="#2EC4B6">TOP 5K DEVS</text>
+      <text x="698" y="386" font-size="10" letter-spacing="1" fill="#5E7186" textLength="140" lengthAdjust="spacingAndGlyphs">GOOGLE &#183; ITI HONOR</text>
+      <text x="698" y="408" font-size="20" font-weight="800" fill="#2EC4B6" textLength="132" lengthAdjust="spacingAndGlyphs">TOP 5K DEVS</text>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" begin="0.6s" repeatCount="indefinite"/>
-      <rect x="330" y="362" width="150" height="58" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
-      <text x="346" y="386" font-size="10" letter-spacing="2" fill="#5E7186">INCO CHAMPIONSHIP</text>
-      <text x="346" y="408" font-size="20" font-weight="800" fill="#F2C811">BEST PROJECT</text>
+      <rect x="330" y="362" width="180" height="58" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+      <text x="346" y="386" font-size="10" letter-spacing="1" fill="#5E7186" textLength="140" lengthAdjust="spacingAndGlyphs">INCO CHAMPIONSHIP</text>
+      <text x="346" y="408" font-size="20" font-weight="800" fill="#F2C811" textLength="144" lengthAdjust="spacingAndGlyphs">BEST PROJECT</text>
     </g>
   </g>
 </svg>
