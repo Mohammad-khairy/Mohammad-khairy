@@ -18,7 +18,7 @@
   <text x="445" y="58" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#F2C811" opacity="0">LET&#8217;S WORK WITH YOUR DATA
     <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.2s" fill="freeze"/>
   </text>
-  <text x="445" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1" fill="#2EC4B6" opacity="0">xcafh121@gmail.com &#183; ALEXANDRIA, EGYPT &#183; PHAROS UNIVERSITY
+  <text x="445" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1" fill="#2EC4B6" opacity="0">mohammadkhairy321@gmail.com &#183; ALEXANDRIA, EGYPT &#183; PHAROS UNIVERSITY
     <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.7s" fill="freeze"/>
   </text>
   <circle cx="120" cy="60" r="3" fill="#2EC4B6">
