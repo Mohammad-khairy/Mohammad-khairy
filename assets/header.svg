@@ -8,6 +8,11 @@
       <stop offset="0" stop-color="#2EC4B6" stop-opacity="0.18"/>
       <stop offset="1" stop-color="#2EC4B6" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <rect width="890" height="240" rx="14" fill="url(#bg)"/>
   <g stroke="#FFFFFF" stroke-opacity="0.04">
@@ -15,22 +20,72 @@
     <line x1="0" y1="144" x2="890" y2="144"/><line x1="0" y1="192" x2="890" y2="192"/>
   </g>
   <g>
-    <rect x="640" y="150" width="16" height="58" rx="3" fill="#F2C811" opacity="0.14"/>
-    <rect x="668" y="128" width="16" height="80" rx="3" fill="#F2C811" opacity="0.20"/>
-    <rect x="696" y="164" width="16" height="44" rx="3" fill="#2EC4B6" opacity="0.18"/>
-    <rect x="724" y="108" width="16" height="100" rx="3" fill="#F2C811" opacity="0.26"/>
-    <rect x="752" y="138" width="16" height="70" rx="3" fill="#2EC4B6" opacity="0.22"/>
-    <rect x="780" y="90" width="16" height="118" rx="3" fill="#F2C811" opacity="0.32"/>
-    <rect x="808" y="120" width="16" height="88" rx="3" fill="#2EC4B6" opacity="0.28"/>
+    <rect x="640" y="150" width="16" height="58" rx="3" fill="#F2C811">
+      <animate attributeName="opacity" values="0.14;0.30;0.14" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="668" y="128" width="16" height="80" rx="3" fill="#F2C811">
+      <animate attributeName="opacity" values="0.20;0.38;0.20" dur="2.7s" begin="0.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="696" y="164" width="16" height="44" rx="3" fill="#2EC4B6">
+      <animate attributeName="opacity" values="0.18;0.34;0.18" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="724" y="108" width="16" height="100" rx="3" fill="#F2C811">
+      <animate attributeName="opacity" values="0.26;0.44;0.26" dur="2.9s" begin="0.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="752" y="138" width="16" height="70" rx="3" fill="#2EC4B6">
+      <animate attributeName="opacity" values="0.22;0.40;0.22" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="780" y="90" width="16" height="118" rx="3" fill="#F2C811">
+      <animate attributeName="opacity" values="0.32;0.52;0.32" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="808" y="120" width="16" height="88" rx="3" fill="#2EC4B6">
+      <animate attributeName="opacity" values="0.28;0.46;0.28" dur="3.1s" begin="1s" repeatCount="indefinite"/>
+    </rect>
   </g>
-  <path d="M600,190 L660,150 L710,168 L760,118 L810,132 L862,84 L862,208 L600,208 Z" fill="url(#area)"/>
-  <polyline points="600,190 660,150 710,168 760,118 810,132 862,84" fill="none" stroke="#2EC4B6" stroke-width="2.5" stroke-opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600,190 L660,150 L710,168 L760,118 L810,132 L862,84 L862,208 L600,208 Z" fill="url(#area)">
+    <animate attributeName="opacity" values="0;1" dur="1.8s" begin="1.2s" fill="freeze"/>
+  </path>
+  <polyline points="600,190 660,150 710,168 760,118 810,132 862,84" fill="none" stroke="#2EC4B6" stroke-width="2.5" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="420" stroke-dashoffset="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="2.2s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
+  </polyline>
   <g fill="#F2C811">
-    <circle cx="660" cy="150" r="4"/><circle cx="760" cy="118" r="4"/><circle cx="862" cy="84" r="4"/>
+    <circle cx="660" cy="150" r="4">
+      <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="118" r="4">
+      <animate attributeName="r" values="4;6;4" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="862" cy="84" r="4">
+      <animate attributeName="r" values="4;6.5;4" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
   </g>
-  <rect x="48" y="72" width="6" height="96" rx="3" fill="#F2C811"/>
-  <text x="72" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="4" fill="#2EC4B6">DATA ANALYTICS PORTFOLIO</text>
-  <text x="72" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="2" fill="#F2C811">MOHAMMAD KHAIRY</text>
-  <text x="72" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#C9D1D9">DATA ANALYST &#183; BI DEVELOPER</text>
-  <text x="72" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8B98A9">Power BI &#183; SQL &#183; Python &#183; Excel &#8212; turning raw tables into decisions</text>
+  <rect x="48" y="72" width="6" height="96" rx="3" fill="#F2C811">
+    <animate attributeName="height" values="0;96" dur="0.8s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="72" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="4" fill="#2EC4B6" opacity="0">DATA ANALYTICS PORTFOLIO
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.2s" fill="freeze"/>
+  </text>
+  <text x="72" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="2" fill="#F2C811" opacity="0">MOHAMMAD KHAIRY
+    <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0.5s" fill="freeze"/>
+  </text>
+  <text x="72" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#C9D1D9" opacity="0">DATA ANALYST &#183; BI DEVELOPER
+    <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0.9s" fill="freeze"/>
+  </text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8B98A9">
+    <text x="72" y="184" opacity="0">Power BI &#183; SQL &#183; Python &#183; Excel &#8212; turning raw tables into decisions
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.30;0.36;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="184" opacity="0">Dashboards that make the numbers impossible to ignore
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.41;0.63;0.69;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="72" y="184" opacity="0">From raw data to decisions that move business
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.66;0.74;0.97;1;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  <rect x="72" y="92" width="420" height="34" fill="url(#shine)" opacity="0.9">
+    <animate attributeName="x" values="-420;520" dur="3.8s" begin="1.6s" repeatCount="indefinite"/>
+  </rect>
 </svg>
