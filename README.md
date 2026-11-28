@@ -18,8 +18,10 @@ WHERE   certification = 'Google Data Analytics Professional'
   AND   award         = 'Best Technical Project - 2nd INCO Championship';
 ```
 
+## 🔁 How I Work With Data
+
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt=""/>
+  <img src="assets/pipeline.svg" width="100%" alt="Extract, Model, Analyze, Visualize"/>
 </p>
 
 ## 🎛️ Skill Matrix
@@ -32,39 +34,19 @@ WHERE   certification = 'Google Data Analytics Professional'
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🛒 [Olist Sales Dashboard](https://mohammad-khairy.github.io/portfolio/)
-E-commerce sales tracked end to end, from raw tables to an interactive dashboard.
-
-`Power BI` `DAX` · [Case study](https://mohammad-khairy.github.io/portfolio/)
-
+<td width="50%">
+  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-olist.svg" width="100%" alt="Olist Sales Dashboard"/></a>
 </td>
-<td width="50%" valign="top">
-
-### 📊 [AURA Revenue Dashboard](https://mohammad-khairy.github.io/portfolio/)
-Revenue visualized with interactive BI reporting.
-
-`Power BI` `Power Query` · [Case study](https://mohammad-khairy.github.io/portfolio/)
-
+<td width="50%">
+  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-aura.svg" width="100%" alt="AURA Revenue Dashboard"/></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🏬 [Shopee Case Study](https://mohammad-khairy.github.io/portfolio/)
-E-commerce analytics case-study presentation.
-
-`SQL` `BI Reporting` · [Case study](https://mohammad-khairy.github.io/portfolio/)
-
+<td width="50%">
+  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-shopee.svg" width="100%" alt="Shopee Case Study"/></a>
 </td>
-<td width="50%" valign="top">
-
-### 👥 [Human Capital Analysis](https://mohammad-khairy.github.io/portfolio/)
-Full HR analytics project built in Excel.
-
-`Excel` `Power Pivot` · [Case study](https://mohammad-khairy.github.io/portfolio/)
-
+<td width="50%">
+  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-humancapital.svg" width="100%" alt="Human Capital Analysis"/></a>
 </td>
 </tr>
 </table>
@@ -77,11 +59,9 @@ Full HR analytics project built in Excel.
 
 ## 🏆 Recognition
 
-| Recognition | Awarded by |
-| :--- | :--- |
-| 🎓 Google Data Analytics Professional Certificate | Google |
-| 🌍 Top 5,000 Developers in Egypt | Google & ITI, Build with AI |
-| 🥇 Best Technical Project | 2nd INCO Championship |
+<p align="center">
+  <img src="assets/certs.svg" width="100%" alt="Certifications and awards"/>
+</p>
 
 ## 📈 By the Numbers
 
