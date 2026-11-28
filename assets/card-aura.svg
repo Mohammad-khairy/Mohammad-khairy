@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="150" viewBox="0 0 430 150">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1B2E"/><stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="shim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="430" height="150" rx="14" fill="url(#cbg)" stroke="#1E3A5F"/>
+  <rect x="0" y="14" width="4" height="122" rx="2" fill="#2EC4B6">
+    <animate attributeName="opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-120" y="0" width="120" height="150" fill="url(#shim)">
+    <animate attributeName="x" values="-120;430" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="24" y="42" font-size="19" font-weight="700" fill="#FFFFFF" textLength="250" lengthAdjust="spacingAndGlyphs">AURA Revenue Dashboard</text>
+    <text x="24" y="66" font-size="11.5" fill="#8B98A9" textLength="250" lengthAdjust="spacingAndGlyphs">Interactive revenue BI reporting</text>
+    <text x="24" y="124" font-size="11" letter-spacing="1" fill="#2EC4B6" textLength="200" lengthAdjust="spacingAndGlyphs">Power BI  ·  Power Query</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="310,110 340,88 366,98 396,64" stroke="#2EC4B6" stroke-width="2.5" filter="url(#cg)"/>
+    <polyline points="310,110 340,88 366,98 396,64" stroke="#F2C811" stroke-width="2.5" stroke-dasharray="16 160" stroke-dashoffset="176">
+      <animate attributeName="stroke-dashoffset" values="176;0" dur="3s" repeatCount="indefinite"/>
+    </polyline>
+    <circle cx="396" cy="64" r="4" fill="#F2C811" filter="url(#cg)">
+      <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
