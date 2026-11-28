@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="150" viewBox="0 0 430 150">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1B2E"/><stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="shim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="430" height="150" rx="14" fill="url(#cbg)" stroke="#1E3A5F"/>
+  <rect x="0" y="14" width="4" height="122" rx="2" fill="#F2C811">
+    <animate attributeName="opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-120" y="0" width="120" height="150" fill="url(#shim)">
+    <animate attributeName="x" values="-120;430" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="24" y="42" font-size="19" font-weight="700" fill="#FFFFFF" textLength="250" lengthAdjust="spacingAndGlyphs">Olist Sales Dashboard</text>
+    <text x="24" y="66" font-size="11.5" fill="#8B98A9" textLength="250" lengthAdjust="spacingAndGlyphs">E-commerce sales, end to end</text>
+    <text x="24" y="124" font-size="11" letter-spacing="1" fill="#F2C811" textLength="200" lengthAdjust="spacingAndGlyphs">Power BI  ·  DAX</text>
+  </g>
+  <g>
+    <rect x="316" y="96" width="14" height="34" rx="3" fill="#F2C811"><animate attributeName="height" values="34;46;34" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="96;84;96" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="338" y="76" width="14" height="54" rx="3" fill="#2EC4B6"><animate attributeName="height" values="54;66;54" dur="2.8s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="y" values="76;64;76" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></rect>
+    <rect x="360" y="88" width="14" height="42" rx="3" fill="#F2C811"><animate attributeName="height" values="42;54;42" dur="2.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="88;76;88" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="382" y="60" width="14" height="70" rx="3" fill="#2EC4B6"><animate attributeName="height" values="70;82;70" dur="3s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="y" values="60;48;60" dur="3s" begin="0.2s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
