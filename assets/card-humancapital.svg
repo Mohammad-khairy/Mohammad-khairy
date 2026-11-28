@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="150" viewBox="0 0 430 150">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1B2E"/><stop offset="1" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="shim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cg" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="430" height="150" rx="14" fill="url(#cbg)" stroke="#1E3A5F"/>
+  <rect x="0" y="14" width="4" height="122" rx="2" fill="#2EC4B6">
+    <animate attributeName="opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-120" y="0" width="120" height="150" fill="url(#shim)">
+    <animate attributeName="x" values="-120;430" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="24" y="42" font-size="19" font-weight="700" fill="#FFFFFF" textLength="250" lengthAdjust="spacingAndGlyphs">Human Capital Analysis</text>
+    <text x="24" y="66" font-size="11.5" fill="#8B98A9" textLength="250" lengthAdjust="spacingAndGlyphs">HR analytics built in Excel</text>
+    <text x="24" y="124" font-size="11" letter-spacing="1" fill="#2EC4B6" textLength="200" lengthAdjust="spacingAndGlyphs">Excel  ·  Power Pivot</text>
+  </g>
+  <g>
+    <rect x="318" y="70" width="18" height="60" rx="4" fill="#2EC4B6" opacity="0.9"><animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="346" y="52" width="18" height="78" rx="4" fill="#F2C811" opacity="0.9"><animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.6s" begin="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="374" y="82" width="18" height="48" rx="4" fill="#2EC4B6" opacity="0.9"><animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
