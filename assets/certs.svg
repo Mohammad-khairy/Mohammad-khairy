@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="100" viewBox="0 0 890 100">
+  
+  <g>
+    <rect x="16" y="14" width="272" height="72" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+    <circle cx="46" cy="50" r="9" fill="none" stroke="#F2C811" stroke-width="2.5">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="2.6s" begin="0.064s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="46" cy="50" r="3.5" fill="#F2C811"/>
+    <text x="66" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" textLength="205" lengthAdjust="spacingAndGlyphs">Google Data Analytics</text>
+    <text x="66" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" letter-spacing="1" fill="#8B98A9" textLength="205" lengthAdjust="spacingAndGlyphs">PROFESSIONAL CERTIFICATE</text>
+  </g>
+  <g>
+    <rect x="310" y="14" width="272" height="72" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+    <circle cx="340" cy="50" r="9" fill="none" stroke="#2EC4B6" stroke-width="2.5">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="2.6s" begin="1.24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="340" cy="50" r="3.5" fill="#2EC4B6"/>
+    <text x="360" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" textLength="205" lengthAdjust="spacingAndGlyphs">Top 5,000 Developers in Egypt</text>
+    <text x="360" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" letter-spacing="1" fill="#8B98A9" textLength="205" lengthAdjust="spacingAndGlyphs">GOOGLE &amp; ITI · BUILD WITH AI</text>
+  </g>
+  <g>
+    <rect x="604" y="14" width="272" height="72" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+    <circle cx="634" cy="50" r="9" fill="none" stroke="#F2C811" stroke-width="2.5">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="2.6s" begin="2.416s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="634" cy="50" r="3.5" fill="#F2C811"/>
+    <text x="654" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" textLength="205" lengthAdjust="spacingAndGlyphs">Best Technical Project</text>
+    <text x="654" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" letter-spacing="1" fill="#8B98A9" textLength="205" lengthAdjust="spacingAndGlyphs">2ND INCO CHAMPIONSHIP</text>
+  </g>
+</svg>
