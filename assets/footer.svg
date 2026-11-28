@@ -4,9 +4,27 @@
       <stop offset="0" stop-color="#12263F"/>
       <stop offset="1" stop-color="#0A1628"/>
     </linearGradient>
+    <linearGradient id="fglint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <rect width="890" height="120" rx="14" fill="url(#fbg)"/>
   <rect x="0" y="0" width="890" height="3" rx="1.5" fill="#F2C811"/>
-  <text x="445" y="58" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#F2C811">LET&#8217;S WORK WITH YOUR DATA</text>
-  <text x="445" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1" fill="#2EC4B6">xcafh121@gmail.com &#183; ALEXANDRIA, EGYPT &#183; PHAROS UNIVERSITY</text>
+  <rect x="0" y="0" width="140" height="3" rx="1.5" fill="url(#fglint)">
+    <animate attributeName="x" values="-140;890" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="445" y="58" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#F2C811" opacity="0">LET&#8217;S WORK WITH YOUR DATA
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.2s" fill="freeze"/>
+  </text>
+  <text x="445" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1" fill="#2EC4B6" opacity="0">xcafh121@gmail.com &#183; ALEXANDRIA, EGYPT &#183; PHAROS UNIVERSITY
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.7s" fill="freeze"/>
+  </text>
+  <circle cx="120" cy="60" r="3" fill="#2EC4B6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="770" cy="60" r="3" fill="#F2C811">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
 </svg>
