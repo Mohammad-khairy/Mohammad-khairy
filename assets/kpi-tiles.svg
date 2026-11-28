@@ -3,28 +3,36 @@
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.1s" fill="freeze"/>
       <animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.6s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/>
-      <rect x="0" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+      <rect x="0" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F">
+        <animate attributeName="stroke" values="#1E3A5F;#2EC4B6;#1E3A5F" dur="4s" repeatCount="indefinite"/>
+      </rect>
       <text x="106" y="60" text-anchor="middle" font-size="34" font-weight="700" fill="#F2C811">7</text>
       <text x="106" y="90" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#2EC4B6">ANALYTICS PROJECTS</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.3s" fill="freeze"/>
       <animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.6s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/>
-      <rect x="226" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+      <rect x="226" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F">
+        <animate attributeName="stroke" values="#1E3A5F;#F2C811;#1E3A5F" dur="4s" begin="1s" repeatCount="indefinite"/>
+      </rect>
       <text x="332" y="60" text-anchor="middle" font-size="34" font-weight="700" fill="#F2C811">6</text>
       <text x="332" y="90" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#2EC4B6">CORE BI &amp; DATA TOOLS</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.5s" fill="freeze"/>
       <animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.6s" begin="0.5s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/>
-      <rect x="452" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+      <rect x="452" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F">
+        <animate attributeName="stroke" values="#1E3A5F;#2EC4B6;#1E3A5F" dur="4s" begin="2s" repeatCount="indefinite"/>
+      </rect>
       <text x="558" y="60" text-anchor="middle" font-size="34" font-weight="700" fill="#F2C811">TOP 5K</text>
       <text x="558" y="90" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#2EC4B6">DEVELOPERS IN EGYPT</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.7s" fill="freeze"/>
       <animateTransform attributeName="transform" type="translate" values="0 10;0 0" dur="0.6s" begin="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/>
-      <rect x="678" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
+      <rect x="678" y="4" width="212" height="112" rx="12" fill="#0D1B2E" stroke="#1E3A5F">
+        <animate attributeName="stroke" values="#1E3A5F;#F2C811;#1E3A5F" dur="4s" begin="3s" repeatCount="indefinite"/>
+      </rect>
       <text x="784" y="60" text-anchor="middle" font-size="34" font-weight="700" fill="#F2C811">INCO</text>
       <text x="784" y="90" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#2EC4B6">BEST TECHNICAL PROJECT</text>
     </g>
