@@ -14,7 +14,7 @@ SELECT  'Mohammad Khairy'                           AS name,
               'Excel', 'Power Query', 'DAX']        AS toolbox
 FROM    analytics_talent
 WHERE   certification = 'Google Data Analytics Professional'
-  AND   honor         = 'Top 5,000 Developers - Google & ITI Build with AI'
+  AND   honor         = 'Top 5,000 Developers - Google & ITI Build with AI: MASR Edition'
   AND   award         = 'Best Technical Project - 2nd INCO Championship';
 ```
 
