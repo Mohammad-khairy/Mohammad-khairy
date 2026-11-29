@@ -35,18 +35,18 @@ WHERE   certification = 'Google Data Analytics Professional'
 <table>
 <tr>
 <td width="50%">
-  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-olist.svg" width="100%" alt="Olist Sales Dashboard"/></a>
+  <a href="https://github.com/Mohammad-khairy/olist-store-analytics"><img src="assets/card-olist.svg" width="100%" alt="Olist Sales Dashboard"/></a>
 </td>
 <td width="50%">
-  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-aura.svg" width="100%" alt="AURA Revenue Dashboard"/></a>
+  <a href="https://github.com/Mohammad-khairy/aura-ecommerce-dashboard"><img src="assets/card-aura.svg" width="100%" alt="AURA Revenue Dashboard"/></a>
 </td>
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-shopee.svg" width="100%" alt="Shopee Case Study"/></a>
+  <a href="https://github.com/Mohammad-khairy/shopee-xpress-logistics"><img src="assets/card-shopee.svg" width="100%" alt="Shopee Case Study"/></a>
 </td>
 <td width="50%">
-  <a href="https://mohammad-khairy.github.io/portfolio/"><img src="assets/card-humancapital.svg" width="100%" alt="Human Capital Analysis"/></a>
+  <a href="https://github.com/Mohammad-khairy/human-capital-excel-dashboard"><img src="assets/card-humancapital.svg" width="100%" alt="Human Capital Analysis"/></a>
 </td>
 </tr>
 </table>
