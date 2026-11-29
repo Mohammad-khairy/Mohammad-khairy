@@ -16,7 +16,7 @@
     </circle>
     <circle cx="340" cy="50" r="3.5" fill="#2EC4B6"/>
     <text x="360" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" textLength="205" lengthAdjust="spacingAndGlyphs">Top 5,000 Developers in Egypt</text>
-    <text x="360" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" letter-spacing="1" fill="#8B98A9" textLength="205" lengthAdjust="spacingAndGlyphs">GOOGLE &amp; ITI · BUILD WITH AI</text>
+    <text x="360" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" letter-spacing="1" fill="#8B98A9" textLength="205" lengthAdjust="spacingAndGlyphs">BUILD WITH AI: MASR EDITION</text>
   </g>
   <g>
     <rect x="604" y="14" width="272" height="72" rx="12" fill="#0D1B2E" stroke="#1E3A5F"/>
